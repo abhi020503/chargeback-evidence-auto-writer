@@ -102,4 +102,3 @@ This project directly addresses **Track 02: AI Risk Manager (defense‑only)** b
 
 **GitHub:** [https://github.com/abhi020503/]  
 **Email:** [abhikulkarni0511@gmail.com]  
-**LinkedIn:** [https://www.linkedin.com/in/abhijeet-kulkarni-818b1824a/]
